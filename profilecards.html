@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    header {
+      position: sticky;
+      top: 0;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      z-index: 999;
+    }
+    header h1 {
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      /* Makes the container a flex container */
+      background-color: red;
+    }
+    .cards {
+      position: relative; /* 👈 Needed for .badge to be positioned correctly */
+      display: inline-block;
+      padding: 20px;
+      border: 1px solid #ccc;
+      margin: 10px;
+    }
+
+    .cards img {
+      width: 300px;
+      height: auto; /* ✅ Use either fixed height OR auto, not both */
+      border-radius: 4px;
+    }
+
+    .cards h2 {
+      margin: 10px 0 5px;
+      color: white;
+    }
+
+    .cards p {
+      font-size: 0.9rem;
+      color: white;
+    }
+
+    .cards button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .cards button:hover {
+      background-color: #0056b3;
+    }
+
+    /* NEW Badge */
+    .badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: blue;
+      color: red;
+      padding: 4px 8px;
+      font-size: 0.75rem;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+  </style>
+  <body>
+    <header>
+      <h1>My Favorite Liverpool Players</h1>
+    </header>
+    <div class="container">
+      <div class="cards">
+        <div class="badge">RB</div>
+        <img src="/arnold.jpg" alt="Alexandor" />
+        <h2>Alexandor Arnold</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+        <button>Contact</button>
+      </div>
+      <div class="cards">
+        <div class="badge">CB</div>
+        <img src="/vandijk.jpg" alt="Van Dijk" />
+        <h2>Van Dijk</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <button>Contact</button>
+      </div>
+      <div class="cards">
+        <div class="badge">RW</div>
+        <img src="/salah.jpg" alt="Salah" />
+        <h2>Mohammad Salah</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <button>Contact</button>
+      </div>
+    </div>
+    <!-- Scrollable Content -->
+    <div class="scroll-content">
+      <h2>More Content</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
+        porttitor tortor nec quam aliquam, non ultricies neque laoreet. Nulla
+        facilisi.
+      </p>
+      <p>
+        Sed eu nibh a augue ullamcorper viverra. Cras feugiat bibendum felis,
+        nec posuere nulla luctus sed. Suspendisse sit amet dui et nulla
+        hendrerit consequat.
+      </p>
+      <p>
+        Etiam quis eros magna. Phasellus sed nisi in eros convallis consequat.
+        In pulvinar risus eget sapien malesuada, non placerat purus cursus.
+      </p>
+      <p>
+        Morbi facilisis laoreet turpis, sit amet finibus urna pulvinar in. Etiam
+        nec odio ac metus vehicula convallis eget a risus.
+      </p>
+      <p>
+        Donec fringilla risus ut tellus viverra, at faucibus ipsum pulvinar.
+        Pellentesque lobortis efficitur purus, non fermentum erat iaculis ac.
+      </p>
+      <p>
+        Vivamus tincidunt gravida magna, vel sodales augue efficitur nec.
+        Pellentesque tempor felis ac feugiat convallis.
+      </p>
+      <p>
+        Integer sit amet felis eget turpis eleifend sodales. Vivamus vitae
+        gravida tortor, nec congue nisl.
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris
+        porttitor tortor nec quam aliquam, non ultricies neque laoreet. Nulla
+        facilisi.
+      </p>
+      <p>
+        Sed eu nibh a augue ullamcorper viverra. Cras feugiat bibendum felis,
+        nec posuere nulla luctus sed. Suspendisse sit amet dui et nulla
+        hendrerit consequat.
+      </p>
+      <p>
+        Etiam quis eros magna. Phasellus sed nisi in eros convallis consequat.
+        In pulvinar risus eget sapien malesuada, non placerat purus cursus.
+      </p>
+      <p>
+        Morbi facilisis laoreet turpis, sit amet finibus urna pulvinar in. Etiam
+        nec odio ac metus vehicula convallis eget a risus.
+      </p>
+      <p>
+        Donec fringilla risus ut tellus viverra, at faucibus ipsum pulvinar.
+        Pellentesque lobortis efficitur purus, non fermentum erat iaculis ac.
+      </p>
+      <p>
+        Vivamus tincidunt gravida magna, vel sodales augue efficitur nec.
+        Pellentesque tempor felis ac feugiat convallis.
+      </p>
+      <p>
+        Integer sit amet felis eget turpis eleifend sodales. Vivamus vitae
+        gravida tortor, nec congue nisl.
+      </p>
+    </div>
+  </body>
+</html>
